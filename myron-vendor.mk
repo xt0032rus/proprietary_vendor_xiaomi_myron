@@ -106,7 +106,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/cameraopt_reservemem.json:$(TARGET_COPY_OUT_ODM)/etc/camera/cameraopt_reservemem.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/cameraopt_vendor.json:$(TARGET_COPY_OUT_ODM)/etc/camera/cameraopt_vendor.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/camerascene.json:$(TARGET_COPY_OUT_ODM)/etc/camera/camerascene.json \
-    vendor/xiaomi/myron/proprietary/odm/etc/camera/camxoverridesettings.txt:$(TARGET_COPY_OUT_ODM)/etc/camera/camxoverridesettings.txt \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/cls_scene.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/cls_scene.minn \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/colorfix.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/colorfix.minn \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/com.xiaomi.dcal.w_01.t4_03.golden:$(TARGET_COPY_OUT_ODM)/etc/camera/com.xiaomi.dcal.w_01.t4_03.golden \
@@ -426,8 +425,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/chiofflinesetting.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/chiofflinesetting.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/cinelook.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/cinelook.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/cinematic.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/cinematic.json \
-    vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/dualbokehpreview.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/dualbokehpreview.json \
-    vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/dualbokehsnapshot.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/dualbokehsnapshot.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/ecoMetaExtension.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/ecoMetaExtension.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/ecoMetaExtensionExt.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/ecoMetaExtensionExt.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/ecoMetaInfo.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/ecoMetaInfo.json \
@@ -444,18 +441,14 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/frontsinglesnapshot.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/frontsinglesnapshot.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/frontsupernightsnapshot.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/frontsupernightsnapshot.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/idcardsnapshot.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/idcardsnapshot.json \
-    vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/leicasnapshot.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/leicasnapshot.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/longexposurepreview.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/longexposurepreview.json \
-    vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/manualpreview.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/manualpreview.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/manualrawsnapshot.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/manualrawsnapshot.json \
-    vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/manualsnapshot.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/manualsnapshot.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/manualultrarawsnapshot.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/manualultrarawsnapshot.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/miuicamerayuv2heic.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/miuicamerayuv2heic.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/miuicamerayuv2jpeg.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/miuicamerayuv2jpeg.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/miviphotographerconfig.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/miviphotographerconfig.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/mivisettings.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/mivisettings.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/mivistreamformat.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/mivistreamformat.json \
-    vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/mivivendorstreamconfig.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/mivivendorstreamconfig.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/normalsnapshot.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/normalsnapshot.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/offlinelivephoto.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/offlinelivephoto.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/overridesettings.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/overridesettings.json \
@@ -467,10 +460,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/rearsimplevideo.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/rearsimplevideo.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/rearsimplevideowitheis.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/rearsimplevideowitheis.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/rearsupernightsnapshot.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/rearsupernightsnapshot.json \
-    vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/satburstsnapshot.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/satburstsnapshot.json \
-    vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/satpreview.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/satpreview.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/satsettings.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/satsettings.json \
-    vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/satsnapshot.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/satsnapshot.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/sdksnapshot.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/sdksnapshot.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/settings.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/settings.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/xiaomi/simplepreview.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/simplepreview.json \
