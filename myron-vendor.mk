@@ -173,6 +173,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/human_seg_trimap_quant_npu_768.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/human_seg_trimap_quant_npu_768.minn \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/human_segmentation_512/lm_human_segmentation_512_model:$(TARGET_COPY_OUT_ODM)/etc/camera/human_segmentation_512/lm_human_segmentation_512_model \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/human_segmentation_512/lm_human_segmentation_512_pipeline:$(TARGET_COPY_OUT_ODM)/etc/camera/human_segmentation_512/lm_human_segmentation_512_pipeline \
+    vendor/xiaomi/myron/proprietary/odm/etc/camera/camxoverridesettings.txt:$(TARGET_COPY_OUT_ODM)/etc/camera/camxoverridesettings.txt \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/immune_mode_config.txt:$(TARGET_COPY_OUT_ODM)/etc/camera/immune_mode_config.txt \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/immune_test_config.json:$(TARGET_COPY_OUT_ODM)/etc/camera/immune_test_config.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/immunesystem_hook_case.json:$(TARGET_COPY_OUT_ODM)/etc/camera/immunesystem_hook_case.json \
