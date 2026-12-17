@@ -657,7 +657,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/myron/proprietary/odm/etc/display/mdss_dsi_p11u_42_0d_0a_dsc_cmd_bl.json:$(TARGET_COPY_OUT_ODM)/etc/display/mdss_dsi_p11u_42_0d_0a_dsc_cmd_bl.json \
     vendor/xiaomi/myron/proprietary/odm/etc/display/qdcm_calib_data_xiaomi_p11u_42_0d_0a_cmd_mode_dsc_dsi_panel.json:$(TARGET_COPY_OUT_ODM)/etc/display/qdcm_calib_data_xiaomi_p11u_42_0d_0a_cmd_mode_dsc_dsi_panel.json \
     vendor/xiaomi/myron/proprietary/odm/etc/dolby/dax-default-spatializer.xml:$(TARGET_COPY_OUT_ODM)/etc/dolby/dax-default-spatializer.xml \
-    vendor/xiaomi/myron/proprietary/odm/etc/dolby/dax-default.xml:$(TARGET_COPY_OUT_ODM)/etc/dolby/dax-default.xml \
     vendor/xiaomi/myron/proprietary/odm/etc/init/nfc2-service-nxp.rc:$(TARGET_COPY_OUT_ODM)/etc/init/nfc2-service-nxp.rc \
     vendor/xiaomi/myron/proprietary/odm/etc/me_config.xml:$(TARGET_COPY_OUT_ODM)/etc/me_config.xml \
     vendor/xiaomi/myron/proprietary/odm/etc/sensors/config/5cm_blue.png:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/5cm_blue.png \
