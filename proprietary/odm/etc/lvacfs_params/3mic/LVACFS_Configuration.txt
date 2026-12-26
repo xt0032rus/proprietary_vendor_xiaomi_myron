@@ -1,0 +1,43 @@
+43                                      // Number_of_arguments
+16                                     // MajorBaselineVersion
+0                                       // MinorBaselineVersion
+0                                       // MinorMinorBaselineVersion
+8                                       // PatchBaselineVersion
+LVM_MODE_ON                             // AZProc
+LVACFS_ABSOLUTE_PATH                    // PathDef
+1                                       // NbCalibration360s
+/odm/etc/lvacfs_params/3mic/DatOut_AC16.dat              // CalibrationFile0
+9                                    // NbProfile
+1                                      // DeviceId1
+/odm/etc/lvacfs_params/3mic/LVACFS_ControlParams.txt           // Profile standard
+2                                      // DeviceId2
+/odm/etc/lvacfs_params/3mic/LVACFS_ControlParams_Landscape_WNS_OFF_3D_OFF.txt
+3                                      // DeviceId3
+/odm/etc/lvacfs_params/3mic/LVACFS_ControlParams_Landscape_WNS_OFF_3D_ON.txt
+4                                      // DeviceId4
+/odm/etc/lvacfs_params/3mic/LVACFS_ControlParams_Landscape_WNS_ON_3D_OFF.txt
+5                                      // DeviceId5
+/odm/etc/lvacfs_params/3mic/LVACFS_ControlParams_Landscape_WNS_ON_3D_ON.txt
+6                                      // DeviceId6
+/odm/etc/lvacfs_params/3mic/LVACFS_ControlParams_Portrait_WNS_OFF_3D_OFF.txt
+7                                      // DeviceId7
+/odm/etc/lvacfs_params/3mic/LVACFS_ControlParams_Portrait_WNS_OFF_3D_ON.txt
+8                                      // DeviceId8
+/odm/etc/lvacfs_params/3mic/LVACFS_ControlParams_Portrait_WNS_ON_3D_OFF.txt
+9                                      // DeviceId9
+/odm/etc/lvacfs_params/3mic/LVACFS_ControlParams_Portrait_WNS_ON_3D_ON.txt
+LVM_MODE_OFF                            // EnableDebug
+LVM_MODE_OFF                            // StatusReporting
+/data/vendor/audio/LVAC_Status.bin          // LVAC_StatusFile
+LVACFS_PCM_MODE_CONTINUOUS                    // InPCMSavingMode
+16000                                   // InPCMSavingBufferSize
+/data/vendor/audio/Ac_in.pcm                // InPCMSavingFilename
+LVACFS_PCM_MODE_OFF                     // InPCMInjectionMode
+16000                                   // InPCMInjectionBufferSize
+/data/vendor/audio/TestInput.pcm                  // InPCMInjectionFilename
+LVACFS_PCM_MODE_CONTINUOUS                    // OutPCMSavingMode
+16000                                   // OutPCMSavingBufferSize
+/data/vendor/audio/Ac_out.pcm               // OutPCMSavingFilename
+LVACFS_PCM_MODE_OFF                     // OutPCMInjectionMode
+16000                                   // OutPCMInjectionBufferSize
+/data/vendor/audio/TestOutput.pcm                  // OutPCMInjectionFilename

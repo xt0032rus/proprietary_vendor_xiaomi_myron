@@ -106,6 +106,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/cameraopt_reservemem.json:$(TARGET_COPY_OUT_ODM)/etc/camera/cameraopt_reservemem.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/cameraopt_vendor.json:$(TARGET_COPY_OUT_ODM)/etc/camera/cameraopt_vendor.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/camerascene.json:$(TARGET_COPY_OUT_ODM)/etc/camera/camerascene.json \
+    vendor/xiaomi/myron/proprietary/odm/etc/camera/camxoverridesettings.txt:$(TARGET_COPY_OUT_ODM)/etc/camera/camxoverridesettings.txt \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/cls_scene.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/cls_scene.minn \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/colorfix.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/colorfix.minn \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/com.xiaomi.dcal.w_01.t4_03.golden:$(TARGET_COPY_OUT_ODM)/etc/camera/com.xiaomi.dcal.w_01.t4_03.golden \
@@ -173,7 +174,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/human_seg_trimap_quant_npu_768.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/human_seg_trimap_quant_npu_768.minn \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/human_segmentation_512/lm_human_segmentation_512_model:$(TARGET_COPY_OUT_ODM)/etc/camera/human_segmentation_512/lm_human_segmentation_512_model \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/human_segmentation_512/lm_human_segmentation_512_pipeline:$(TARGET_COPY_OUT_ODM)/etc/camera/human_segmentation_512/lm_human_segmentation_512_pipeline \
-    vendor/xiaomi/myron/proprietary/odm/etc/camera/camxoverridesettings.txt:$(TARGET_COPY_OUT_ODM)/etc/camera/camxoverridesettings.txt \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/immune_mode_config.txt:$(TARGET_COPY_OUT_ODM)/etc/camera/immune_mode_config.txt \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/immune_test_config.json:$(TARGET_COPY_OUT_ODM)/etc/camera/immune_test_config.json \
     vendor/xiaomi/myron/proprietary/odm/etc/camera/immunesystem_hook_case.json:$(TARGET_COPY_OUT_ODM)/etc/camera/immunesystem_hook_case.json \
@@ -657,8 +657,30 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/myron/proprietary/odm/etc/display/ltm_config_xiaomi_p11u_42_0d_0a_cmd_mode_dsc_dsi_panel.xml:$(TARGET_COPY_OUT_ODM)/etc/display/ltm_config_xiaomi_p11u_42_0d_0a_cmd_mode_dsc_dsi_panel.xml \
     vendor/xiaomi/myron/proprietary/odm/etc/display/mdss_dsi_p11u_42_0d_0a_dsc_cmd_bl.json:$(TARGET_COPY_OUT_ODM)/etc/display/mdss_dsi_p11u_42_0d_0a_dsc_cmd_bl.json \
     vendor/xiaomi/myron/proprietary/odm/etc/display/qdcm_calib_data_xiaomi_p11u_42_0d_0a_cmd_mode_dsc_dsi_panel.json:$(TARGET_COPY_OUT_ODM)/etc/display/qdcm_calib_data_xiaomi_p11u_42_0d_0a_cmd_mode_dsc_dsi_panel.json \
+    vendor/xiaomi/myron/proprietary/odm/etc/display/sm8850_sr_1x_y1280x720.dlc:$(TARGET_COPY_OUT_ODM)/etc/display/sm8850_sr_1x_y1280x720.dlc \
+    vendor/xiaomi/myron/proprietary/odm/etc/display/sm8850_sr_1x_y544x960.dlc:$(TARGET_COPY_OUT_ODM)/etc/display/sm8850_sr_1x_y544x960.dlc \
+    vendor/xiaomi/myron/proprietary/odm/etc/display/sm8850_sr_1x_y720x1280.dlc:$(TARGET_COPY_OUT_ODM)/etc/display/sm8850_sr_1x_y720x1280.dlc \
+    vendor/xiaomi/myron/proprietary/odm/etc/display/sm8850_sr_1x_y960x544.dlc:$(TARGET_COPY_OUT_ODM)/etc/display/sm8850_sr_1x_y960x544.dlc \
+    vendor/xiaomi/myron/proprietary/odm/etc/display/sm8850_sr_2x_y1280x720.dlc:$(TARGET_COPY_OUT_ODM)/etc/display/sm8850_sr_2x_y1280x720.dlc \
+    vendor/xiaomi/myron/proprietary/odm/etc/display/sm8850_sr_2x_y544x960.dlc:$(TARGET_COPY_OUT_ODM)/etc/display/sm8850_sr_2x_y544x960.dlc \
+    vendor/xiaomi/myron/proprietary/odm/etc/display/sm8850_sr_2x_y720x1280.dlc:$(TARGET_COPY_OUT_ODM)/etc/display/sm8850_sr_2x_y720x1280.dlc \
+    vendor/xiaomi/myron/proprietary/odm/etc/display/sm8850_sr_2x_y960x544.dlc:$(TARGET_COPY_OUT_ODM)/etc/display/sm8850_sr_2x_y960x544.dlc \
+    vendor/xiaomi/myron/proprietary/odm/etc/display/sm8850_sr_3x_y384x640.dlc:$(TARGET_COPY_OUT_ODM)/etc/display/sm8850_sr_3x_y384x640.dlc \
+    vendor/xiaomi/myron/proprietary/odm/etc/display/sm8850_sr_3x_y640x384.dlc:$(TARGET_COPY_OUT_ODM)/etc/display/sm8850_sr_3x_y640x384.dlc \
     vendor/xiaomi/myron/proprietary/odm/etc/dolby/dax-default-spatializer.xml:$(TARGET_COPY_OUT_ODM)/etc/dolby/dax-default-spatializer.xml \
     vendor/xiaomi/myron/proprietary/odm/etc/init/nfc2-service-nxp.rc:$(TARGET_COPY_OUT_ODM)/etc/init/nfc2-service-nxp.rc \
+    vendor/xiaomi/myron/proprietary/odm/etc/lvacfs_params/3mic/DatOut_AC16.dat:$(TARGET_COPY_OUT_ODM)/etc/lvacfs_params/3mic/DatOut_AC16.dat \
+    vendor/xiaomi/myron/proprietary/odm/etc/lvacfs_params/3mic/LVACFS_Calibration.dat:$(TARGET_COPY_OUT_ODM)/etc/lvacfs_params/3mic/LVACFS_Calibration.dat \
+    vendor/xiaomi/myron/proprietary/odm/etc/lvacfs_params/3mic/LVACFS_Configuration.txt:$(TARGET_COPY_OUT_ODM)/etc/lvacfs_params/3mic/LVACFS_Configuration.txt \
+    vendor/xiaomi/myron/proprietary/odm/etc/lvacfs_params/3mic/LVACFS_ControlParams.txt:$(TARGET_COPY_OUT_ODM)/etc/lvacfs_params/3mic/LVACFS_ControlParams.txt \
+    vendor/xiaomi/myron/proprietary/odm/etc/lvacfs_params/3mic/LVACFS_ControlParams_Landscape_WNS_OFF_3D_OFF.txt:$(TARGET_COPY_OUT_ODM)/etc/lvacfs_params/3mic/LVACFS_ControlParams_Landscape_WNS_OFF_3D_OFF.txt \
+    vendor/xiaomi/myron/proprietary/odm/etc/lvacfs_params/3mic/LVACFS_ControlParams_Landscape_WNS_OFF_3D_ON.txt:$(TARGET_COPY_OUT_ODM)/etc/lvacfs_params/3mic/LVACFS_ControlParams_Landscape_WNS_OFF_3D_ON.txt \
+    vendor/xiaomi/myron/proprietary/odm/etc/lvacfs_params/3mic/LVACFS_ControlParams_Landscape_WNS_ON_3D_OFF.txt:$(TARGET_COPY_OUT_ODM)/etc/lvacfs_params/3mic/LVACFS_ControlParams_Landscape_WNS_ON_3D_OFF.txt \
+    vendor/xiaomi/myron/proprietary/odm/etc/lvacfs_params/3mic/LVACFS_ControlParams_Landscape_WNS_ON_3D_ON.txt:$(TARGET_COPY_OUT_ODM)/etc/lvacfs_params/3mic/LVACFS_ControlParams_Landscape_WNS_ON_3D_ON.txt \
+    vendor/xiaomi/myron/proprietary/odm/etc/lvacfs_params/3mic/LVACFS_ControlParams_Portrait_WNS_OFF_3D_OFF.txt:$(TARGET_COPY_OUT_ODM)/etc/lvacfs_params/3mic/LVACFS_ControlParams_Portrait_WNS_OFF_3D_OFF.txt \
+    vendor/xiaomi/myron/proprietary/odm/etc/lvacfs_params/3mic/LVACFS_ControlParams_Portrait_WNS_OFF_3D_ON.txt:$(TARGET_COPY_OUT_ODM)/etc/lvacfs_params/3mic/LVACFS_ControlParams_Portrait_WNS_OFF_3D_ON.txt \
+    vendor/xiaomi/myron/proprietary/odm/etc/lvacfs_params/3mic/LVACFS_ControlParams_Portrait_WNS_ON_3D_OFF.txt:$(TARGET_COPY_OUT_ODM)/etc/lvacfs_params/3mic/LVACFS_ControlParams_Portrait_WNS_ON_3D_OFF.txt \
+    vendor/xiaomi/myron/proprietary/odm/etc/lvacfs_params/3mic/LVACFS_ControlParams_Portrait_WNS_ON_3D_ON.txt:$(TARGET_COPY_OUT_ODM)/etc/lvacfs_params/3mic/LVACFS_ControlParams_Portrait_WNS_ON_3D_ON.txt \
     vendor/xiaomi/myron/proprietary/odm/etc/me_config.xml:$(TARGET_COPY_OUT_ODM)/etc/me_config.xml \
     vendor/xiaomi/myron/proprietary/odm/etc/sensors/config/5cm_blue.png:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/5cm_blue.png \
     vendor/xiaomi/myron/proprietary/odm/etc/sensors/config/5cm_gray.png:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/5cm_gray.png \
@@ -707,6 +729,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/myron/proprietary/odm/etc/sensors/config/sns_mag_cal.json:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/sns_mag_cal.json \
     vendor/xiaomi/myron/proprietary/odm/etc/sensors/config/sns_nonui.json:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/sns_nonui.json \
     vendor/xiaomi/myron/proprietary/odm/etc/sensors/config/sns_oem_pocket.json:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/sns_oem_pocket.json \
+    vendor/xiaomi/myron/proprietary/odm/etc/sensors/config/sns_oem_shkcam.json:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/sns_oem_shkcam.json \
     vendor/xiaomi/myron/proprietary/odm/etc/sensors/config/sns_offbody_detect_phone.json:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/sns_offbody_detect_phone.json \
     vendor/xiaomi/myron/proprietary/odm/etc/sensors/config/sns_pedometer.json:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/sns_pedometer.json \
     vendor/xiaomi/myron/proprietary/odm/etc/sensors/config/sns_rmd.json:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/sns_rmd.json \
