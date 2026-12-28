@@ -15,3 +15,4 @@ proprietary/odm/lib64/camera/com.qti.tuned.myron_sunny_ovx9500_wide_i.bin filter
 proprietary/odm/lib64/libarcsoft_astronomical_photography.so filter=lfs diff=lfs merge=lfs -text
 proprietary/odm/lib64/libarcsoft_scbokeh_video.so filter=lfs diff=lfs merge=lfs -text
 radio/*.img filter=lfs diff=lfs merge=lfs -text
+proprietary/odm/firmware_qtvm/system.img filter=lfs diff=lfs merge=lfs -text

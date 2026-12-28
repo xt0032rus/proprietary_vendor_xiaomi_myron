@@ -781,6 +781,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/myron/proprietary/odm/firmware/glove_model.tflite:$(TARGET_COPY_OUT_ODM)/firmware/glove_model.tflite \
     vendor/xiaomi/myron/proprietary/odm/firmware/myron_fts_thp_config.ini:$(TARGET_COPY_OUT_ODM)/firmware/myron_fts_thp_config.ini \
     vendor/xiaomi/myron/proprietary/odm/firmware/tfa98xx.cnt:$(TARGET_COPY_OUT_ODM)/firmware/tfa98xx.cnt \
+    vendor/xiaomi/myron/proprietary/odm/firmware_qtvm/system.img:$(TARGET_COPY_OUT_ODM)/firmware_qtvm/system.img \
     vendor/xiaomi/myron/proprietary/odm/firmware_oemvm/oemvm/boot/oemvm.elf:$(TARGET_COPY_OUT_ODM)/firmware_oemvm/oemvm/boot/oemvm.elf \
     vendor/xiaomi/myron/proprietary/odm/firmware_oemvm/oemvm/oemvm.dtbo:$(TARGET_COPY_OUT_ODM)/firmware_oemvm/oemvm/oemvm.dtbo \
     vendor/xiaomi/myron/proprietary/odm/lib64/bm6a81v04s14n00.sm8845.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n00.sm8845.bin \
